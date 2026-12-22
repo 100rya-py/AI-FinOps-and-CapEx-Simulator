@@ -1,18 +1,18 @@
 meta:
   currency: USD
-  last_updated: '2026-12-21'
+  last_updated: '2026-12-22'
 providers:
   aws:
     nvidia_a100:
       on_demand_rate: 2.71
-      spot_rate_baseline: 0.78
+      spot_rate_baseline: 0.89
     nvidia_h100:
       on_demand_rate: 3.76
-      spot_rate_baseline: 1.15
+      spot_rate_baseline: 1.61
   deepinfra:
     nvidia_a100:
       on_demand_rate: 3.5
-      spot_rate_baseline: 0.93
+      spot_rate_baseline: 1.23
     nvidia_h100:
       on_demand_rate: 7.0
-      spot_rate_baseline: 2.46
+      spot_rate_baseline: 1.73
